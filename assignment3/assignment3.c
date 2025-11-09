@@ -15,10 +15,18 @@ const char* rpstest(const char* p1, const char* p2) {
     }
     if (strcmp(p1, "Scissors") == 0 && strcmp(p2, "Paper") == 0) {
         return "Player1";
+    } if (p1 == NULL || p2 == NULL) {
+        return "Invalid";
     }
 
+    
+    if (strcmp(p1, p2) == 0) {
+        return "Draw";
+    }
+
+
    
-    return "Invalid";
+   
 }
 
 

@@ -7,19 +7,22 @@ extern "C" {
 using namespace Microsoft::VisualStudio::CppUnitTestFramework;
 
 namespace unitest3
-  
+
 
 
 {
-    TEST_CLASS(RpsTests)
+    TEST_CLASS(RpsTest)
     {
     public:
-        // TestMethod 1: Rock vs Scissors ¡ú Player1
+        // TestMethod 1: Æ½¾ÖÓÃÀý
         TEST_METHOD(TestMethod1)
         {
-            const char* result = rpstest("Rock", "Scissors");
-            Assert::AreEqual("Player1", result);
-        }
-    };
-}
+            Assert::AreEqual("Draw", rpstest("Rock", "Rock"));
+            Assert::AreEqual("Draw", rpstest("Paper", "Paper"));
+            Assert::AreEqual("Draw", rpstest("Scissors", "Scissors"));
 
+
+        }
+    }
+    ;
+}

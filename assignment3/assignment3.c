@@ -30,11 +30,4 @@ const char* rps_result(const char* p1, const char* p2) {
     return "Invalid";
 }
 
-int main() {
-    printf("%s\n", rps_result("Rock", "Scissors"));   // Player1
-    printf("%s\n", rps_result("Paper", "Rock"));      // Player1
-    printf("%s\n", rps_result("Scissors", "Rock"));   // Player2
-    printf("%s\n", rps_result("Rock", "Rock"));       // Draw
-    printf("%s\n", rps_result("Stone", "Rock"));      // Invalid
-    return 0;
-}
+

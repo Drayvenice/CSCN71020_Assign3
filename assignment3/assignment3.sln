@@ -1,0 +1,41 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "assignment3", "assignment3.vcxproj", "{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}"
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "unitest3", "..\unitest3\unitest3.vcxproj", "{19A676F3-A2B8-4785-E5CF-B2E675D12542}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Debug|x64.ActiveCfg = Debug|x64
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Debug|x64.Build.0 = Debug|x64
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Debug|x86.ActiveCfg = Debug|Win32
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Debug|x86.Build.0 = Debug|Win32
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Release|x64.ActiveCfg = Release|x64
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Release|x64.Build.0 = Release|x64
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Release|x86.ActiveCfg = Release|Win32
+		{8410E3A4-047B-4C4B-8384-42F3F8C2BB3C}.Release|x86.Build.0 = Release|Win32
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Debug|x64.ActiveCfg = Debug|x64
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Debug|x64.Build.0 = Debug|x64
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Debug|x86.ActiveCfg = Debug|Win32
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Debug|x86.Build.0 = Debug|Win32
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Release|x64.ActiveCfg = Release|x64
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Release|x64.Build.0 = Release|x64
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Release|x86.ActiveCfg = Release|Win32
+		{19A676F3-A2B8-4785-E5CF-B2E675D12542}.Release|x86.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {BA8E402A-6D55-451A-8178-FC2057AD4A51}
+	EndGlobalSection
+EndGlobal
